@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HighSkill HR & IT Consultancy</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+HighSkill
+</div>
+
+<ul class="nav-links">
+
+<li><a href="#">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="services.html">Services</a></li>
+
+<li><a href="payroll.html">Payroll</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Professional HR & IT Consultancy</h1>
+
+<p>
+Empowering businesses with reliable HR consultancy,
+payroll management and innovative IT solutions.
+</p>
+
+<a href="services.html" class="btn">
+Explore Services
+</a>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section class="about">
+
+<h2>Who We Are</h2>
+
+<p>
+
+HighSkill HR & IT Consultancy is committed to helping
+organizations grow through professional Human Resource
+consultancy, payroll management and modern IT solutions.
+
+</p>
+
+</section>
+
+<!-- Services -->
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>HR Consultancy</h3>
+
+<p>
+
+Recruitment, training,
+HR compliance and employee management.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-money-check-dollar"></i>
+
+<h3>Payroll Management</h3>
+
+<p>
+
+Payroll processing,
+payslip preparation,
+salary reports and statutory deductions.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-laptop-code"></i>
+
+<h3>IT Consultancy</h3>
+
+<p>
+
+Web development,
+networking,
+software solutions,
+IT support and cybersecurity.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+© 2026 HighSkill HR & IT Consultancy.
+All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
